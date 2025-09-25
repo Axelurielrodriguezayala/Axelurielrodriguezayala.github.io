@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario sobre Ansiedad Social</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .contenedor {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 16px;
+        }
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        .radio-group, .checkbox-group {
+            margin: 10px 0;
+        }
+        .radio-group label, .checkbox-group label {
+            font-weight: normal;
+            display: inline-block;
+            margin-right: 15px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .volver {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #3498db;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Cuestionario sobre Ansiedad Social</h1>
+        
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="12" max="99">
+            </div>
+            
+            <div class="form-group">
+                <label>¿Experimentas ansiedad en situaciones sociales?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="experiencia" value="si" required> Sí</label>
+                    <label><input type="radio" name="experiencia" value="no"> No</label>
+                    <label><input type="radio" name="experiencia" value="talvez"> A veces</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>¿Qué situaciones te generan más ansiedad? (Selecciona todas las que apliquen)</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="situaciones" value="hablar-publico"> Hablar en público</label>
+                    <label><input type="checkbox" name="situaciones" value="reuniones"> Reuniones sociales</label>
+                    <label><input type="checkbox" name="situaciones" value="comer-frente"> Comer frente a otros</label>
+                    <label><input type="checkbox" name="situaciones" value="conocer-gente"> Conocer gente nueva</label>
+                    <label><input type="checkbox" name="situaciones" value="llamar-atencion"> Ser el centro de atención</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="intensidad">Nivel de ansiedad (1=muy bajo, 10=muy alto):</label>
+                <input type="number" id="intensidad" name="intensidad" min="1" max="10">
+            </div>
+            
+            <div class="form-group">
+                <label for="comentarios">Describe cómo te sientes en situaciones sociales:</label>
+                <textarea id="comentarios" name="comentarios"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="ayuda">¿Has buscado ayuda profesional?</label>
+                <select id="ayuda" name="ayuda">
+                    <option value="">Selecciona una opción</option>
+                    <option value="si">Sí</option>
+                    <option value="no">No, pero estoy considerándolo</option>
+                    <option value="no-interes">No, no estoy interesado</option>
+                </select>
+            </div>
+            
+            <button type="submit">Enviar cuestionario</button>
+        </form>
+        
+        <a href="pagina_web_b1.html" class="volver">Volver a la página principal</a>
+    </div>
+</body>
+</html>

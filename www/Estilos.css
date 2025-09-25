@@ -1,0 +1,104 @@
+
+body{
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #f5f5f5;
+    padding: 20px;
+    text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            position: -webkit-sticky;
+            /* Safari */
+            position: sticky;
+            top: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto', sans-serif;
+    color: #2c3e50;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3498db;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+blockquote {
+    background-color: #f9f9f9;
+    border-left: 5px solid #3498db;
+    padding: 10px 20px;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f5f5f5;
+    font-size: 0.9em;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+.boton-formulario {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.boton-formulario:hover {
+    background-color: #45a049;
+}.descarga-pdf {
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 15px 0;
+    padding: 8px 15px;
+    border: 1px solid #d32f2f;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.descarga-pdf:hover {
+    background-color: #d32f2f;
+    color: white;
+}
+
+.fas {
+    margin-right: 8px;
+}
